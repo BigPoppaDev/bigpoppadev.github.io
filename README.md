@@ -15,4 +15,4 @@ The crossword app icons in `largeprintcrosswords/` come from the logo master (BP
 
 The pictures and icons are made by `tools/make_assets.py`. The "Build page images" workflow runs it and saves the results.
 
-Support: lazyfreelancer1@gmail.com
+Support: bigpoppadevhq@gmail.com
