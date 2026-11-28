@@ -7,6 +7,7 @@ The public pages for Large Print Reader, a Chrome extension by BigPoppaDev.
 - Refunds and cancelling: https://bigpoppadev.github.io/largeprintreader/refunds/
 - Large Print Crosswords home: https://bigpoppadev.github.io/largeprintcrosswords/
 - Large Print Crosswords privacy (account deletion steps at `#delete`): https://bigpoppadev.github.io/largeprintcrosswords/privacy/
+- Never Lose Tabs home, privacy and refunds: https://bigpoppadev.github.io/neverlosetabs/ (privacy/, refunds/)
 
 Plain HTML, CSS and one small script. Nothing to build: edit the files in `largeprintreader/` or `largeprintcrosswords/` and the site updates. The crossword pages share `largeprintreader/site.css`.
 
