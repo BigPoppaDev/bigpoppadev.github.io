@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#14122a"><meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Signing in | Emberhail</title><link rel="stylesheet" href="../style.css"></head>
+<body><header><a href="../">Emberhail</a></header>
+<main id="main">
+<h1 id="t">Signing you in...</h1>
+<div class="card hl"><p id="m">One moment.</p></div>
+</main>
+<footer>&copy; 2026 BigPoppaDev</footer>
+<script>
+(function () {
+  // Supabase sends the browser here after Google sign-in, with ?ticket=<from the game>&code=<one-time code>.
+  // This page hands the code to the game through Supabase. The code is useless without the
+  // secret the game kept on the phone, and it expires in 10 minutes.
+  var URL_ = "https://vqioptllczbyeniiqnvs.supabase.co";
+  var KEY = "sb_publishable_fjFBPAmO_N4MlsdTIiIL5w_pmjVLF8G";
+  var q = new URLSearchParams(location.search);
+  var h = new URLSearchParams(location.hash.replace(/^#/, ""));
+  var t = document.getElementById("t"), m = document.getElementById("m");
+  function show(title, msg) { t.textContent = title; m.textContent = msg; }
+  var ticket = q.get("ticket") || "", code = q.get("code") || "";
+  history.replaceState(null, "", location.pathname);  // keep the code out of history and the address bar
+  if (q.get("error") || h.get("error")) {
+    show("Sign-in didn't finish", "Go back to Emberhail and tap Sign in with Google to try again.");
+    return;
+  }
+  if (!/^[A-Za-z0-9_-]{32,128}$/.test(ticket) || code.length < 8 || code.length > 512) {
+    show("Nothing to sign in", "Open Emberhail and tap Sign in with Google in Settings.");
+    return;
+  }
+  fetch(URL_ + "/rest/v1/rpc/emberhail_put_signin_code", {
+    method: "POST",
+    headers: { "apikey": KEY, "Content-Type": "application/json" },
+    body: JSON.stringify({ p_ticket: ticket, p_code: code })
+  }).then(function (r) { return r.ok ? r.json() : false; }).then(function (ok) {
+    if (ok === true) show("You're signed in", "Go back to Emberhail. It finishes signing you in when you return.");
+    else show("Sign-in didn't finish", "Go back to Emberhail and tap Sign in with Google to try again.");
+  }).catch(function () {
+    show("Couldn't reach Emberhail's server", "Check your connection, then go back to Emberhail and try again.");
+  });
+})();
+</script>
+</body></html>
