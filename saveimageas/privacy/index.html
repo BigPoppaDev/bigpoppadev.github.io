@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy | Save Image As</title>
+<meta name="description" content="What Save Image As does with the images you save, and what ExtensionPay and Stripe handle when you try or buy Plus.">
+<meta name="author" content="BigPoppaDev">
+
+<link rel="canonical" href="https://bigpoppadev.github.io/saveimageas/privacy/">
+<meta property="og:site_name" content="Save Image As JPG, PNG &amp; WebP">
+<meta property="og:title" content="Privacy | Save Image As">
+<meta property="og:description" content="What Save Image As does with the images you save, and what ExtensionPay and Stripe handle when you try or buy Plus.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bigpoppadev.github.io/saveimageas/privacy/">
+<link rel="icon" href="../icon128.png" type="image/png">
+<style>
+:root{--ink:#1b2430;--muted:#5d6878;--line:#e3e7ee;--bg:#f6f8fb;--card:#fff;--accent:#1f5fbf;--deep:#16418a}
+*{box-sizing:border-box} body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--accent)} .wrap{max-width:860px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px} .skip:focus{left:10px;top:10px;background:#fff;padding:8px}
+.nav{background:var(--deep);color:#fff} .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.brand{color:#fff;text-decoration:none;font-weight:700;font-size:19px;display:flex;align-items:center;gap:10px} .brand img{width:32px;height:32px}
+.nav ul{list-style:none;display:flex;gap:18px;margin:0;padding:0} .nav ul a{color:#dfe8ff;text-decoration:none} .nav ul a:hover{text-decoration:underline}
+main{padding:36px 0 48px} h1{font-size:34px;line-height:1.2;margin:0 0 10px} h2{font-size:22px;margin:32px 0 8px}
+.meta{color:var(--muted);font-size:15px} .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:18px 0}
+.hero{background:linear-gradient(135deg,#1f5fbf,#16418a);color:#fff;padding:56px 0} .hero h1{font-size:42px} .hero p{font-size:20px;opacity:.95;max-width:640px}
+.btn{display:inline-block;background:#fff;color:var(--deep);font-weight:700;text-decoration:none;padding:12px 20px;border-radius:10px;margin:10px 12px 0 0}
+.btn.alt{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.7);padding:10px 18px} .btn.solid{background:var(--accent);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px} .grid .card{margin:0} .grid h3{margin:0 0 6px;font-size:18px}
+.reasons li{margin:8px 0} .foot{border-top:1px solid var(--line);color:var(--muted);font-size:15px;padding:24px 0}
+.foot ul{list-style:none;display:flex;gap:16px;padding:0;margin:8px 0}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main part of the page</a>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="../"><img src="../icon128.png" alt="">Save Image As</a>
+  <nav aria-label="Main"><ul><li><a href="../#features">Features</a></li><li><a href="../#plus">Plus</a></li><li><a href="../privacy/">Privacy</a></li><li><a href="mailto:bigpoppadevhq@gmail.com">Contact</a></li></ul></nav>
+</div></header>
+<main id="main"><article class="wrap">
+<h1>Privacy</h1>
+<p class="meta">Effective date: December 19, 2026. This page covers the Save Image As JPG, PNG &amp; WebP Chrome extension (version 1.0.0 and later, free and Plus) and this website. Save Image As is made by BigPoppaDev.</p>
+
+<p><strong>The short version:</strong> images you save are converted on your computer and saved to your Downloads folder. Save Image As doesn't send them, or the pages you visit, to us or anyone else, and it has no ads, analytics or tracking. To know whether you have Plus, it checks with ExtensionPay, the payment service we use. If you start a trial or buy Plus, ExtensionPay keeps your email address, and Stripe handles your payment.</p>
+
+<h2>What the extension does with images</h2>
+<p>When you right-click an image and choose a format, the extension downloads that one image from the address the page already uses, converts it inside Chrome, and saves the new file with Chrome's downloads. With Plus, <em>Save all images on this page</em> reads the list of images on the page you right-clicked (their addresses and sizes) so you can pick which to save. Nothing happens until you choose one of these menu items, and the extension does not watch or record the pages you visit.</p>
+
+<h2>What the extension stores, and where</h2>
+<ul>
+  <li>Your settings, such as whether to ask where to save, and the Plus settings for quality, size, file names and folder. Chrome keeps these in its extension storage and may sync them to your other computers if you've turned on Chrome sync.</li>
+  <li>For a few minutes while you use them, the image address of a pending save, or the list of images on a page for <em>Save all images</em>. These are kept only in memory and are cleared when Chrome closes.</li>
+  <li>The last answer about your plan (free, trial or Plus), so the extension works offline.</li>
+  <li>A random ID that ExtensionPay creates when the extension is installed, the install date, and your plan details from ExtensionPay (including the email address you gave it, once you start a trial or buy Plus).</li>
+</ul>
+
+<h2>Permissions</h2>
+<ul>
+  <li><strong>Context menus</strong>: adds <em>Save image as</em> to the right-click menu.</li>
+  <li><strong>Downloads</strong> (Chrome shows "Manage your downloads"): saves the converted image. The extension doesn't read, open or change your other downloads.</li>
+  <li><strong>Active tab and scripting</strong>: only after you right-click on a page, to read an image that exists only inside that page, to list a page's images for <em>Save all images</em>, or to show a short message if a save fails.</li>
+  <li><strong>Offscreen</strong>: draws SVG images so they can be converted.</li>
+  <li><strong>Storage</strong>: keeps your settings.</li>
+  <li><strong>Optional site access</strong>: some sites only share their images with extensions you allow. Only then, the extension asks Chrome to allow that one site, and only if you click <em>Allow</em>. You can see and remove the sites you've allowed on the extension's settings page.</li>
+</ul>
+
+<h2>What leaves your computer</h2>
+<ul>
+  <li><strong>Image downloads.</strong> To convert an image, the extension downloads it from the site it's on, just as the page already did. If you've allowed that site, Chrome sends your cookies for that site with the request, as it does for the page itself, so images that need you to be signed in still work.</li>
+  <li><strong>Plan checks.</strong> The extension sends its random ID to extensionpay.com to find out whether you have a trial or Plus. It never sends images, page addresses or browsing.</li>
+  <li><strong>Trials and purchases.</strong> If you choose <em>Try Plus free</em>, <em>Get Plus</em> or <em>Already paid? Log in</em>, a page from ExtensionPay opens. It asks for your email address, and ExtensionPay keeps it to link your trial or purchase to you and to send you sign-in links. Payments are processed by Stripe; your card details go to Stripe and are not stored by us or by ExtensionPay. ExtensionPay and Stripe handle this information under their own privacy policies. We may use the email address and plan of people who try or buy Plus to help with support and refunds.</li>
+  <li>If you remove the extension, Chrome opens a page on this website asking why. Answering is optional and opens an email you choose whether to send.</li>
+</ul>
+<p>Save Image As has no servers of its own and runs no code from anywhere else. We don't sell, rent or share your information, and we don't use it for advertising or to decide credit or lending. Our use of information follows the Chrome Web Store User Data Policy, including its Limited Use requirements.</p>
+
+<h2>This website</h2>
+<p>This website is hosted on GitHub Pages. GitHub may log visitors' IP addresses for security, as described in GitHub's own privacy statement. We don't add any analytics or tracking to this site.</p>
+
+<h2>Removing your data</h2>
+<p>Images you saved stay in your Downloads folder until you delete them. Removing the extension from Chrome deletes its settings and removes any site access you allowed. To have your email address and purchase record removed from ExtensionPay, email us at <a href="mailto:bigpoppadevhq@gmail.com">bigpoppadevhq@gmail.com</a>. Stripe keeps its own payment records under its own privacy policy.</p>
+
+<h2>Children</h2>
+<p>Save Image As is not directed at children under 13, and we don't knowingly collect information from them.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the new version will be posted here with a new effective date. If a change affects what the extension stores or sends, we'll say so in its Chrome Web Store listing too.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:bigpoppadevhq@gmail.com">bigpoppadevhq@gmail.com</a></p>
+</article></main>
+<footer class="foot"><div class="wrap">
+  <p>Save Image As JPG, PNG &amp; WebP is made by BigPoppaDev. Support: <a href="mailto:bigpoppadevhq@gmail.com">bigpoppadevhq@gmail.com</a></p>
+  <ul><li><a href="../privacy/">Privacy</a></li><li><a href="../refunds/">Refunds</a></li></ul>
+  <p>© 2026 BigPoppaDev</p>
+</div></footer>
+</body>
+</html>
